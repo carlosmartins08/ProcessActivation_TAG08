@@ -6,19 +6,33 @@ import { useTranslation } from './LanguageContext';
 const FinalCTA: React.FC = () => {
   const { t } = useTranslation();
 
+  const handleContactClick = () => {
+    if (typeof window !== 'undefined' && (window as any).gtag) {
+      // Dispara evento para GA4 e Google Ads
+      (window as any).gtag('event', 'generate_lead', {
+        currency: 'BRL',
+        value: 0,
+        source: 'whatsapp_button',
+      });
+      
+      // Se tivermos um rótulo de conversão específico do Ads no futuro, adicionamos aqui
+      console.log('Evento de conversão disparado');
+    }
+  };
+
   return (
     <section id="contato" className="py-32 bg-brand-lime overflow-hidden relative">
-      <div className="absolute inset-0 opacity-10 pointer-events-none">
+      <div className="absolute inset-0 opacity-5 pointer-events-none">
          <div className="grid grid-cols-12 h-full">
-            {[...Array(24)].map((_, i) => (
-              <div key={i} className="border-r border-brand-black h-full"></div>
+            {[...Array(12)].map((_, i) => (
+              <div key={i} className="border-r border-brand-black/40 h-full"></div>
             ))}
          </div>
       </div>
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
-        <h2 className="text-5xl md:text-7xl font-black text-brand-black mb-8 leading-[0.9] tracking-tighter uppercase">
-          {t.cta.title.split('?')[0]}?
+        <h2 className="section-heading text-5xl md:text-7xl text-brand-black mb-8 leading-[0.9] tracking-tighter">
+          {t.cta.title}
         </h2>
         <p className="text-brand-black font-bold text-xl mb-12 max-w-2xl mx-auto opacity-80">
           {t.cta.desc}
@@ -29,7 +43,8 @@ const FinalCTA: React.FC = () => {
               href="https://wa.me/message/XURZIJ762YMVB1" 
               target="_blank" 
               rel="noopener noreferrer"
-              className="px-12 py-6 bg-brand-black text-brand-lime font-black text-2xl rounded-2xl hover:bg-slate-800 transition-all shadow-2xl hover:scale-105 active:scale-95 flex items-center gap-4 uppercase tracking-tight"
+              className="btn-secondary btn-lg hover:bg-slate-800 hover:scale-105 active:scale-95 flex items-center gap-4"
+              onClick={handleContactClick}
             >
               {t.cta.button}
             </a>

@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef, useMemo } from 'react';
 import Link from 'next/link';
 import { Icons } from '../constants';
 import { useTranslation } from './LanguageContext';
@@ -13,36 +13,37 @@ const Navbar: React.FC = () => {
   const [menuScrollY, setMenuScrollY] = useState(0);
   const menuRef = useRef<HTMLDivElement>(null);
 
-  const navItems = [
-    { label: t.navbar.menu.problem, href: '#problema', id: 'problema' },
-    { label: t.navbar.menu.solution, href: '#solucao', id: 'solucao' },
-    { label: t.navbar.menu.plan, href: '#pilares', id: 'pilares' },
-    { label: t.navbar.menu.cycle, href: '#ciclo', id: 'ciclo' },
-  ];
+  const navSections = useMemo(() => ([
+    { id: 'desafio', href: '#desafio', label: t.navbar.menu.desafio },
+    { id: 'ativacao', href: '#ativacao', label: t.navbar.menu.ativacao },
+    { id: 'pilares', href: '#pilares', label: t.navbar.menu.pilares },
+    { id: 'ciclo', href: '#ciclo', label: t.navbar.menu.ciclo },
+    { id: 'faq', href: '#faq', label: t.navbar.menu.faq },
+  ]), [t]);
+  const sectionIds = useMemo(() => navSections.map(section => section.id), [navSections]);
 
   useEffect(() => {
     const handleScroll = () => {
-      window.requestAnimationFrame(() => {
-        setIsScrolled(window.scrollY > 50);
+    window.requestAnimationFrame(() => {
+      setIsScrolled(window.scrollY > 50);
 
-        const sections = ['problema', 'solucao', 'pilares', 'ciclo'];
-        const current = sections.find(section => {
-          const el = document.getElementById(section);
-          if (el) {
-            const rect = el.getBoundingClientRect();
-            return rect.top >= -100 && rect.top <= 400;
-          }
-          return false;
-        });
-        
-        if (current) setActiveSection(current);
-        else if (window.scrollY < 100) setActiveSection('hero');
+      const current = sectionIds.find(section => {
+        const el = document.getElementById(section);
+        if (el) {
+          const rect = el.getBoundingClientRect();
+          return rect.top >= -100 && rect.top <= 400;
+        }
+        return false;
       });
+      
+      if (current) setActiveSection(current);
+      else if (window.scrollY < 100) setActiveSection('hero');
+    });
     };
 
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
-  }, [t]);
+  }, [sectionIds]);
 
   const handleMenuScroll = () => {
     if (menuRef.current) {
@@ -59,6 +60,14 @@ const Navbar: React.FC = () => {
       document.body.style.overflow = 'unset';
     }
   }, [isMenuOpen]);
+
+  const progressWidth = useMemo(() => {
+    if (activeSection === 'hero') return '5%';
+    const idx = navSections.findIndex((section) => section.id === activeSection);
+    if (idx === -1) return '5%';
+    const percent = ((idx + 1) / navSections.length) * 100;
+    return `${Math.min(100, Math.max(5, percent))}%`;
+  }, [activeSection, navSections]);
 
   return (
     <>
@@ -85,7 +94,7 @@ const Navbar: React.FC = () => {
         </Link>
 
         <div className="hidden md:flex items-center gap-1 bg-white/5 p-1 rounded-xl border border-white/5" role="menubar">
-          {navItems.map((item) => (
+          {navSections.map((item) => (
             <Link
               key={item.id}
               href={item.href}
@@ -107,9 +116,9 @@ const Navbar: React.FC = () => {
 
         <Link 
           href="#contato" 
-          className={`hidden sm:flex items-center gap-2 px-5 py-2.5 bg-brand-lime text-brand-black rounded-xl text-[10px] font-black uppercase tracking-widest hover:bg-white hover:shadow-[0_0_20px_rgba(255,255,255,0.2)] transition-all`}
+          className="hidden sm:inline-flex items-center btn-primary btn-sm hover:bg-white hover:text-brand-black hover:shadow-xl"
         >
-          {t.navbar.diagnosis} <span className="hidden lg:inline">{t.navbar.free}</span>
+          {t.navbar.diagnosis}
         </Link>
 
         <button 
@@ -130,7 +139,7 @@ const Navbar: React.FC = () => {
           <div className="absolute bottom-0 left-0 h-[2px] bg-brand-lime/20 w-full overflow-hidden rounded-b-2xl" aria-hidden="true">
             <div 
               className="h-full bg-brand-lime transition-all duration-500 shadow-[0_0_10px_#D4FF00]" 
-              style={{ width: `${Math.min(100, (activeSection === 'hero' ? 5 : activeSection === 'problema' ? 25 : activeSection === 'solucao' ? 50 : activeSection === 'pilares' ? 75 : 100))}%` }}
+              style={{ width: progressWidth }}
             ></div>
           </div>
         )}
@@ -178,7 +187,7 @@ const Navbar: React.FC = () => {
         </div>
         
         <nav className="relative z-10 flex flex-col gap-6 pt-36 pb-20 my-auto" aria-label="Links do menu móvel">
-          {navItems.map((item, idx) => (
+          {navSections.map((item, idx) => (
             <Link
               key={idx}
               href={item.href}
@@ -208,7 +217,7 @@ const Navbar: React.FC = () => {
               <Link 
                 href="#contato"
                 onClick={() => setIsMenuOpen(false)}
-                className="inline-flex items-center justify-center py-8 px-16 bg-brand-lime text-brand-black font-black text-2xl rounded-[3rem] uppercase italic tracking-tighter transition-all hover:bg-white hover:scale-105 active:scale-95 shadow-[0_20px_60px_rgba(212,255,0,0.2)]"
+                className="btn-primary btn-lg justify-center italic tracking-tighter transition-all hover:bg-white hover:scale-105 active:scale-95 shadow-[0_20px_60px_rgba(212,255,0,0.2)]"
               >
                 {t.cta.button}
               </Link>

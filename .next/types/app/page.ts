@@ -1,4 +1,4 @@
-// File: C:\Users\leobe\Documents\Aplicação_vibe code_CarlosHenrique\LandingPage_plano-base-_TAG08\app\page.tsx
+// File: C:\Users\leobe\Documents\Aplicacao_vibe code_CarlosHenrique\LandingPage_ProcessActivation_TAG08\app\page.tsx
 import * as entry from '../../../app/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

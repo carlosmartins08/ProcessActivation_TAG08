@@ -4,38 +4,48 @@ import { Language, TranslationSchema } from './types';
 export const translations: Record<Language, TranslationSchema> = {
   pt: {
     hero: {
-      badge: "Plano Base Studio",
-      title: "Venda mais.",
-      titleAccent: "Apareça melhor.",
-      description: "Transformamos empresas estagnadas em marcas dominantes através de gestão estratégica de marketing e design de elite.",
-      cta: "Agendar Diagnóstico",
-      limited: "Vagas Limitadas",
+      badge: "Process Activation | TAG08",
+      title: "Ativação, ensino aplicado",
+      titleAccent: "e governança da execução.",
+      description: "O verdadeiro ganho acontece quando a estrutura é ensinada corretamente, aplicada no dia a dia, acompanhada de perto e ajustada continuamente à realidade da operação.",
+      bullets: [
+        "Transforme processos estruturados em aprendizado aplicado.",
+        "Instale um método operacional ensinável e sustentável.",
+        "Conduza a adoção com treinamento, acompanhamento e ajustes incrementais.",
+        "Reduza improvisos e consolide um padrão de execução consistente."
+      ],
+      cta: "Agendar conversa",
+      ctaMicrocopy: "Conversa de qualificação para entender seu cenário, confirmar pré-requisito e indicar o melhor caminho.",
+      ctaSecondary: "Entender como funciona",
+      limited: "Sem improvisos. Apenas método."
     },
     navbar: {
-      diagnosis: "Diagnóstico",
-      free: "Gratuito",
+      diagnosis: "Agendar conversa",
+      free: "Sem compromisso",
       menu: {
-        problem: "Problema",
-        solution: "Solução",
-        plan: "O Plano",
-        cycle: "Ciclo",
+        desafio: "Desafio",
+        ativacao: "Ativação",
+        pilares: "Pilares",
+        ciclo: "Ciclo",
+        faq: "FAQ",
       }
     },
     problem: {
-      label: "O Cenário Atual",
-      title: "Sua empresa está estagnada no \"quase\"?",
-      description: "O marketing amador é o maior dreno de caixa da sua empresa. Sem uma gestão de estúdio, você está apenas queimando recursos sem construir patrimônio digital.",
+      label: "O desafio pós-estruturação",
+      title: "Processos bem definidos não garantem execução.",
+      description: "Após a fase de diagnóstico e modelagem, a estrutura existe, mas não consegue se sustentar na rotina. O Process Activation evita que ela vire apenas documentação.",
       items: [
-        "Falta de constância na comunicação",
-        "Tráfego pago sem estratégia de conversão",
-        "Incerteza sobre o retorno do investimento",
-        "Sobrecarga operacional do sócio"
+        "Processos bem definidos, mas pouco utilizados.",
+        "Dificuldade das equipes em se adaptar.",
+        "Sobrecarga da liderança para garantir execução.",
+        "Ausência de método claro para ensinar e sustentar o novo modelo.",
+        "Perda gradual da disciplina operacional."
       ],
       cards: {
-        posts: "Postagens Irregulares",
-        leads: "Leads Desqualificados",
-        money: "Dinheiro Perdido",
-        brand: "Marca Invisível",
+        posts: "Processos esquecidos",
+        leads: "Equipes desconectadas",
+        money: "Liderança sobrecarregada",
+        brand: "Disciplina perdida",
       }
     },
     pillars: {
@@ -50,28 +60,25 @@ export const translations: Record<Language, TranslationSchema> = {
     },
     faq: {
       title: "Perguntas Frequentes",
-      subtitle: "FAQ — Perguntas Frequentes sobre o Plano Base TAG08",
+      subtitle: "FAQ — Esclareça dúvidas sobre o Process Activation",
       items: [
-        { question: "O Plano Base é indicado para qualquer tipo de empresa?", answer: "O Plano Base é indicado para empresas que já validaram seu modelo de negócio e estão em fase de consolidação digital, mas ainda não possuem uma equipe interna de marketing. Não é um plano para negócios em estágio inicial ou que buscam apenas postagens pontuais." },
-        { question: "Esse plano é apenas gestão de redes sociais?", answer: "Não. O Plano Base vai além da gestão de redes sociais. Ele inclui diagnóstico estratégico, planejamento de pauta, produção, publicação e análise mensal, formando um sistema contínuo de posicionamento e crescimento digital, e não apenas execução de conteúdo." },
-        { question: "Em quais canais os conteúdos são publicados?", answer: "Os conteúdos são publicados no Instagram e Facebook, conforme definido no planejamento mensal. Outros canais podem ser avaliados em propostas específicas ou planos complementares." },
-        { question: "Quem cria os temas e ideias dos conteúdos?", answer: "A TAG08 propõe os temas e diretrizes estratégicas, e o cliente pode contribuir com sugestões e informações do negócio. O planejamento final é sempre validado em conjunto antes do início da produção." },
-        { question: "Os vídeos precisam ser gravados pela TAG08?", answer: "Não necessariamente. Os vídeos podem ser gravados pela TAG08 ou fornecidos pelo cliente, desde que sigam os direcionamentos definidos no planejamento para garantir qualidade e coerência com a estratégia." },
-        { question: "Como funciona o acompanhamento dos resultados?", answer: "Mensalmente, realizamos uma reunião de acompanhamento e entregamos um relatório com análises de engajamento, permitindo compreender o desempenho dos conteúdos e ajustar o direcionamento estratégico quando necessário." },
-        { question: "Existe contrato de fidelidade?", answer: "Não. O Plano Base não possui fidelidade contratual. Caso o cliente decida cancelar, é necessário apenas um aviso prévio de 30 dias." },
-        { question: "Posso contratar conteúdos ou serviços extras?", answer: "Sim. Quando houver necessidade, é possível contratar conteúdos extras ou serviços complementares, de forma avulsa, sem alterar o formato do Plano Base." },
-        { question: "O Plano Base garante resultados específicos?", answer: "Não trabalhamos com promessas irreais. O Plano Base oferece estrutura, método, constância e clareza estratégica. Resultados dependem de mercado, produto, engajamento e participação do cliente." },
-        { question: "O que é esperado do cliente durante o plano?", answer: "Para o bom andamento, o cliente deve: Fornecer materiais nos prazos, indicar um ponto focal para aprovações e participar das reuniões mensais de alinhamento. Isso garante fluidez e qualidade." },
-        { question: "Em quanto tempo começo a ver os conteúdos no ar?", answer: "Após a aprovação do planejamento, iniciamos a produção. Todo mês, um novo ciclo começa no dia 15, garantindo previsibilidade e organização do calendário." },
-        { question: "Esse plano pode evoluir conforme meu negócio cresce?", answer: "Sim. O Plano Base foi pensado como porta de entrada para soluções escaláveis. À medida que o negócio evolui, novas estratégias, formatos e serviços podem ser incorporados." }
+        { question: "O Process Activation substitui o Process Intelligence?", answer: "TAG08 é condicionado à contratação prévia do Process Intelligence." },
+        { question: "Esse serviço redesenha processos ou faz novo diagnóstico?", answer: "Não. O serviço não redesenha processos, não realiza novo diagnóstico e não substitui a fase de estruturação." },
+        { question: "A TAG08 executa a operação no lugar da equipe?", answer: "Não. O Process Activation não contempla execução direta das atividades operacionais, nem substitui funções internas de gestão, coordenação ou operação." },
+        { question: "Como funciona o ciclo mensal na prática?", answer: "Todo mês existe um ciclo de construção/evolução do método, definição da jornada do mês, treinamentos especializados, materiais de apoio, acompanhamento da execução real e ajustes incrementais com base no aprendizado do período." },
+        { question: "O que é o FIM?", answer: "É o Framework de Implementação do Método: a estrutura mensal que organiza construção/refinamento do método, jornada de aplicação, conteúdo programático e priorização estratégica conforme a realidade do negócio." },
+        { question: "Onde o SEBRAE entra nesse serviço?", answer: "Como complemento estratégico para viabilizar materiais educacionais/metodológicos e ativos didáticos. Não cobre acompanhamento mensal, construção do método, treinamentos conduzidos pela TAG08 nem governança da execução." },
+        { question: "O investimento mensal inclui projetos via SEBRAE?", answer: "Não. Projetos incentivados têm orçamento, escopo e prazos próprios e são tratados de forma independente do investimento mensal." },
+        { question: "O que pode impactar o ritmo das entregas?", answer: "A ausência ou atraso de participação da liderança, disponibilidade das equipes, aplicação interna do método e fornecimento de insumos pode impactar o ritmo do plano de trabalho e das entregas." },
+        { question: "Em quanto tempo a equipe começa a aplicar o método?", answer: "O serviço trabalha com fases de método ensinável (semanas 1–2) e ativação prática (semanas 3–6), mas o ritmo real depende da maturidade da equipe, do momento do negócio e do engajamento interno." }
       ]
     },
     cta: {
-      title: "Pronto para o próximo nível?",
-      desc: "Clique no botão abaixo para agendar uma reunião de diagnóstico gratuita com nosso time sênior.",
-      button: "Agendar Agora via WhatsApp",
-      disclaimer: "Ao clicar, você concorda com o processamento dos seus dados para fins de contato comercial conforme nossa política de privacidade.",
-      urgency: "Vagas limitadas para novos parceiros este mês",
+      title: "Se a estrutura já existe, o próximo passo é adoção com método.",
+      desc: "Agende uma conversa para validar o pré-requisito, entender seu momento operacional e confirmar se o Process Activation é o encaixe correto para sua fase atual.",
+      button: "Agendar conversa",
+      disclaimer: "Ao iniciar o contato, você autoriza a TAG08 a tratar seus dados para fins de diagnóstico comercial conforme nossa política de privacidade.",
+      urgency: "Sem compromisso. O objetivo é mapear cenário e alinhar expectativas com clareza."
     },
     cookie: {
       title: "Privacidade & Dados",
@@ -103,38 +110,48 @@ export const translations: Record<Language, TranslationSchema> = {
   },
   en: {
     hero: {
-      badge: "Studio Base Plan",
-      title: "Sell more.",
-      titleAccent: "Look better.",
-      description: "We transform stagnant companies into dominant brands through strategic marketing management and elite design.",
-      cta: "Schedule Diagnosis",
-      limited: "Limited Spots",
+      badge: "Process Activation | TAG08",
+      title: "Activation, applied learning",
+      titleAccent: "and execution governance.",
+      description: "Real gain happens when the structure is taught correctly, applied daily, closely monitored, and continuously adjusted to the operation's reality.",
+      bullets: [
+        "Turn structured processes into applied learning.",
+        "Install a teachable and sustainable operational method.",
+        "Lead adoption with training, follow-up, and incremental adjustments.",
+        "Cut improvisation and cement a consistent execution standard."
+      ],
+      cta: "Schedule a conversation",
+      ctaMicrocopy: "Qualifying conversation to understand your scenario, confirm prerequisites, and indicate the best path.",
+      ctaSecondary: "Learn how it works",
+      limited: "No improvisation. Just method."
     },
     navbar: {
-      diagnosis: "Diagnosis",
-      free: "Free",
+      diagnosis: "Schedule conversation",
+      free: "No strings",
       menu: {
-        problem: "Problem",
-        solution: "Solution",
-        plan: "The Plan",
-        cycle: "Cycle",
+        desafio: "Challenge",
+        ativacao: "Activation",
+        pilares: "Pillars",
+        ciclo: "Cycle",
+        faq: "FAQ",
       }
     },
     problem: {
-      label: "The Current Scenario",
-      title: "Is your company stuck in \"almost\"?",
-      description: "Amateur marketing is the biggest cash drain on your business. Without studio management, you're just burning resources without building digital equity.",
+      label: "The post-structuring challenge",
+      title: "Well-defined processes don't guarantee execution.",
+      description: "After the diagnosis and modeling phase, the structure exists but doesn't take hold in the routine. Process Activation prevents the created structure from becoming mere documentation.",
       items: [
-        "Lack of consistency in communication",
-        "Paid media without conversion strategy",
-        "Uncertainty about return on investment",
-        "Partner operational overload"
+        "Well-defined processes but little use.",
+        "Teams struggle to adapt.",
+        "Leadership overloaded to ensure execution.",
+        "No clear method to teach and sustain the new model.",
+        "Gradual loss of operational discipline."
       ],
       cards: {
-        posts: "Irregular Posts",
-        leads: "Unqualified Leads",
-        money: "Wasted Money",
-        brand: "Invisible Brand",
+        posts: "Unused Processes",
+        leads: "Misaligned Teams",
+        money: "Overwhelmed Leadership",
+        brand: "Discipline Drift",
       }
     },
     pillars: {
@@ -149,28 +166,25 @@ export const translations: Record<Language, TranslationSchema> = {
     },
     faq: {
       title: "Frequently Asked Questions",
-      subtitle: "FAQ — Frequently Asked Questions about the TAG08 Base Plan",
+      subtitle: "FAQ — Clarify doubts about Process Activation",
       items: [
-        { question: "Is the Base Plan suitable for any type of company?", answer: "The Base Plan is indicated for companies that have already validated their business model and are in a digital consolidation phase but do not yet have an internal marketing team. It is not for early-stage startups or one-off posts." },
-        { question: "Is this plan just social media management?", answer: "No. The Base Plan goes beyond social media management. It includes strategic diagnosis, content planning, production, publishing, and monthly analysis for a continuous growth system." },
-        { question: "On which channels is the content published?", answer: "Content is published on Instagram and Facebook, as defined in the monthly planning. Other channels can be evaluated in specific proposals or complementary plans." },
-        { question: "Who creates the themes and ideas for the content?", answer: "TAG08 proposes the themes and strategic guidelines, and the client can contribute with business suggestions. Final planning is always validated together before production starts." },
-        { question: "Do the videos need to be recorded by TAG08?", answer: "Not necessarily. Videos can be recorded by TAG08 or provided by the client, as long as they follow the planning guidelines to ensure quality and coherence." },
-        { question: "How does the results tracking work?", answer: "Every month, we hold a follow-up meeting and deliver a report with engagement analysis, allowing us to adjust the strategic direction when necessary." },
-        { question: "Is there a loyalty contract?", answer: "No. The Base Plan has no contractual loyalty. If the client decides to cancel, only a 30-day notice is required." },
-        { question: "Can I hire extra content or services?", answer: "Yes. When needed, extra content or complementary services can be hired on a one-off basis without changing the Base Plan format." },
-        { question: "Does the Base Plan guarantee specific results?", answer: "We don't work with unrealistic promises. We offer structure, method, and consistency. Results depend on market, product, and client participation." },
-        { question: "What is expected from the client during the plan?", answer: "Clients should provide materials on time, appoint a focal point for approvals, and participate in monthly alignment meetings to ensure fluidity." },
-        { question: "How soon will I see the content live?", answer: "After planning approval, we start production. Every month, a new cycle begins on the 15th, ensuring predictability and organization." },
-        { question: "Can this plan evolve as my business grows?", answer: "Yes. The Base Plan was designed as an entry point for scalable solutions. As the business evolves, new strategies and services can be incorporated." }
+        { question: "Does Process Activation replace Process Intelligence?", answer: "No. Process Activation depends on the prior contracting of Process Intelligence; it exists to activate, teach, and sustain the structure already built." },
+        { question: "Does this service redesign processes or run a new diagnosis?", answer: "No. The service does not redesign processes, does not conduct a new diagnosis, and does not replace the structuring phase." },
+        { question: "Does TAG08 run the operation instead of the team?", answer: "No. Process Activation does not include the direct execution of operational activities, nor does it replace internal management, coordination, or operational roles." },
+        { question: "How does the monthly cycle work in practice?", answer: "Every month there is a cycle of method construction/evolution, defining the month's journey, specialized training, supporting materials, practical execution monitoring, and incremental adjustments based on the period's learning." },
+        { question: "What is the FIM?", answer: "The Framework of Implementation of the Method: the monthly structure that organizes method construction/refinement, application journey, programmatic content, and strategic prioritization according to the business reality." },
+        { question: "Where does SEBRAE fit into this service?", answer: "As a strategic complement to enable educational/methodological materials and didactic assets. It does not cover monthly follow-up, method construction, trainings led by TAG08, or execution governance." },
+        { question: "Does the monthly investment include SEBRAE projects?", answer: "No. Incentivized projects have their own budget, scope, and deadlines and are treated independently from the monthly investment." },
+        { question: "What can impact the delivery pace?", answer: "Lack or delay of leadership participation, team availability, internal application of the method, and provision of inputs can impact the work plan and delivery pace." },
+        { question: "How quickly does the team start applying the method?", answer: "The service works with phases of teachable method (weeks 1–2) and practical activation (weeks 3–6), but the real pace depends on the team's maturity, the business moment, and internal engagement." }
       ]
     },
     cta: {
-      title: "Ready for the next level?",
-      desc: "Click the button below to schedule a free diagnostic meeting with our senior team.",
-      button: "Schedule Now via WhatsApp",
-      disclaimer: "By clicking, you agree to the processing of your data for commercial contact purposes as per our privacy policy.",
-      urgency: "Limited spots for new partners this month",
+      title: "If the structure already exists, the next step is adoption with method.",
+      desc: "Schedule a conversation to validate the prerequisite, understand your operational moment, and confirm if Process Activation is the right fit for your current phase.",
+      button: "Schedule a conversation",
+      disclaimer: "By starting contact, you authorize TAG08 to process your data for commercial diagnostics according to our privacy policy.",
+      urgency: "No commitment. The goal is to map the scenario and align expectations with clarity."
     },
     cookie: {
       title: "Privacy & Data",
@@ -202,38 +216,48 @@ export const translations: Record<Language, TranslationSchema> = {
   },
   es: {
     hero: {
-      badge: "Plan Base Studio",
-      title: "Venda más.",
-      titleAccent: "Luzca mejor.",
-      description: "Transformamos empresas estancadas en marcas dominantes a través de gestión estratégica de marketing y diseño de élite.",
-      cta: "Agendar Diagnóstico",
-      limited: "Cupos Limitados",
+      badge: "Process Activation | TAG08",
+      title: "Activación, aprendizaje aplicado",
+      titleAccent: "y gobernanza de la ejecución.",
+      description: "La verdadera ganancia sucede cuando la estructura se enseña correctamente, se aplica a diario, se acompaña de cerca y se ajusta continuamente a la realidad de la operación.",
+      bullets: [
+        "Transforma procesos estructurados en aprendizaje aplicado.",
+        "Instala un método operacional enseñable y sostenible.",
+        "Conduce la adopción con entrenamiento, acompañamiento y ajustes incrementales.",
+        "Reduce improvisaciones y consolida un estándar de ejecución consistente."
+      ],
+      cta: "Agendar conversación",
+      ctaMicrocopy: "Conversación de calificación para entender tu escenario, confirmar el prerequisito e indicar el mejor camino.",
+      ctaSecondary: "Entender cómo funciona",
+      limited: "Sin improvisaciones. Solo método."
     },
     navbar: {
-      diagnosis: "Diagnóstico",
-      free: "Gratis",
+      diagnosis: "Agendar conversación",
+      free: "Sin compromiso",
       menu: {
-        problem: "Problema",
-        solution: "Solución",
-        plan: "El Plan",
-        cycle: "Ciclo",
+        desafio: "Desafío",
+        ativacao: "Activación",
+        pilares: "Pilares",
+        ciclo: "Ciclo",
+        faq: "FAQ",
       }
     },
     problem: {
-      label: "El Escenario Actual",
-      title: "¿Su empresa está estancada en el \"casi\"?",
-      description: "El marketing amateur es el mayor drenaje de efectivo de su empresa. Sin una gestión de estudio, solo está quemando recursos sin construir patrimonio digital.",
+      label: "El desafío post-estructuración",
+      title: "Procesos bien definidos no garantizan ejecución.",
+      description: "Después del diagnóstico y la modelación, la estructura existe pero no se sostiene en la rutina. Process Activation evita que esa estructura se convierta en mera documentación.",
       items: [
-        "Falta de constancia en la comunicación",
-        "Tráfico pagado sin estratégia de conversión",
-        "Incertidumbre sobre el retorno de inversión",
-        "Sobrecarga operativa del socio"
+        "Procesos bien definidos, pero poco utilizados.",
+        "Dificultad para que los equipos se adapten.",
+        "Sobrecarga de la dirección para asegurar la ejecución.",
+        "Falta de método claro para enseñar y sostener el nuevo modelo.",
+        "Pérdida gradual de la disciplina operativa."
       ],
       cards: {
-        posts: "Posteos Irregulares",
-        leads: "Leads Desqualificados",
-        money: "Dinero Perdido",
-        brand: "Marca Invisible",
+        posts: "Procesos olvidados",
+        leads: "Equipos desconectados",
+        money: "Dirección sobrecargada",
+        brand: "Disciplina perdida",
       }
     },
     pillars: {
@@ -247,29 +271,26 @@ export const translations: Record<Language, TranslationSchema> = {
       }
     },
     faq: {
-      title: "Preguntas Frequentes",
-      subtitle: "FAQ — Preguntas Frequentes sobre el Plan Base TAG08",
+      title: "Preguntas frecuentes",
+      subtitle: "FAQ — Aclara dudas sobre Process Activation",
       items: [
-        { question: "¿El Plan Base es adecuado para cualquier tipo de empresa?", answer: "El Plan Base está indicado para empresas que ya validaron su modelo de negocio y están en fase de consolidación digital, pero aún no tienen equipo interno. No es para negocios iniciales o publicaciones puntuales." },
-        { question: "¿Este plan es solo gestión de redes sociales?", answer: "No. El Plan Base va más allá. Incluye diagnóstico estratégico, planificación de contenido, producción, publicación y análisis mensual para un crecimiento digital continuo." },
-        { question: "¿En qué canales se publican los contenidos?", answer: "Se publican en Instagram y Facebook, según lo definido en la planificación mensual. Otros canales pueden evaluarse en propuestas específicas." },
-        { question: "¿Quién crea los temas e ideas de los contenidos?", answer: "TAG08 propone los temas y el cliente puede contribuir con sugerencias. La planificación final siempre se valida en conjunto antes de la producción." },
-        { question: "¿Los vídeos deben ser grabados por TAG08?", answer: "No necesariamente. Pueden ser grabados por TAG08 o proporcionados por el cliente, siempre que sigan las directrices de planificación para asegurar calidad y coherencia." },
-        { question: "¿Cómo funciona el seguimiento de resultados?", answer: "Mensualmente realizamos una reunión de seguimiento y entregamos un informe de rendimiento para ajustar la dirección estratégica si es necesario." },
-        { question: "¿Existe contrato de permanencia?", answer: "No. El Plan Base no tiene permanencia contractual. Si el cliente decide cancelar, solo se requiere un aviso previo de 30 días." },
-        { question: "¿Puedo contratar contenidos o servicios extras?", answer: "Sí. Cuando sea necesario, se pueden contratar contenidos o servicios extras de forma individual, sin alterar el formato del Plan Base." },
-        { question: "¿El Plan Base garantiza resultados específicos?", answer: "No trabajamos con promesas irreales. Ofrecemos estructura, método y constancia. Los resultados dependen del mercado, producto y participación del cliente." },
-        { question: "¿Qué se espera del cliente durante el plan?", answer: "El cliente debe entregar materiales a tiempo, asignar un punto focal para aprobaciones y participar en reuniones mensuales para asegurar la calidad." },
-        { question: "¿En cuánto tiempo veré el contenido al aire?", answer: "Tras aprobar la planificación, iniciamos la producción. Cada mes, un nuevo ciclo comienza el día 15, asegurando previsibilidad y organización." },
-        { question: "¿Puede este plan evolucionar conforme crece mi negocio?", answer: "Sí. El Plan Base es la puerta de entrada para soluciones escalables. A medida que el negocio evoluciona, se incorporan nuevas estrategias y servicios." }
+        { question: "¿Process Activation sustituye a Process Intelligence?", answer: "No. Process Activation depende de la contratación previa de Process Intelligence; existe para activar, enseñar y sostener la estructura ya construida." },
+        { question: "¿Este servicio rediseña procesos o realiza un nuevo diagnóstico?", answer: "No. El servicio no rediseña procesos, no hace un nuevo diagnóstico y no reemplaza la fase de estructuración." },
+        { question: "¿TAG08 ejecuta la operación en lugar del equipo?", answer: "No. Process Activation no contempla la ejecución directa de actividades operativas, ni reemplaza funciones internas de gestión, coordinación u operación." },
+        { question: "¿Cómo funciona el ciclo mensual en la práctica?", answer: "Cada mes hay un ciclo de construcción/evolución del método, definición del recorrido del mes, entrenamientos especializados, materiales de apoyo, seguimiento de la ejecución práctica y ajustes incrementales según el aprendizaje del periodo." },
+        { question: "¿Qué es el FIM?", answer: "Es el Framework de Implementación del Método: la estructura mensual que organiza la construcción/afinamiento del método, la jornada de aplicación, el contenido programático y la priorización estratégica según la realidad del negocio." },
+        { question: "¿Dónde entra el SEBRAE en este servicio?", answer: "Como complemento estratégico para viabilizar materiales educacionales/metodológicos y activos didácticos. No cubre acompañamiento mensual, construcción del método, entrenamientos dirigidos por TAG08 ni gobernanza de la ejecución." },
+        { question: "¿El inversión mensual incluye proyectos del SEBRAE?", answer: "No. Los proyectos incentivados tienen presupuesto, alcance y plazos propios y se tratan de forma independiente a la inversión mensual." },
+        { question: "¿Qué puede impactar el ritmo de las entregas?", answer: "La ausencia o demora en la participación de liderazgo, disponibilidad de equipos, aplicación interna del método y suministro de insumos puede impactar el ritmo del plan de trabajo y las entregas." },
+        { question: "¿En cuánto tiempo el equipo empieza a aplicar el método?", answer: "El servicio trabaja con fases de método enseñable (semanas 1–2) y activación práctica (semanas 3–6), pero el ritmo real depende de la madurez del equipo, del momento del negocio y del compromiso interno." }
       ]
     },
     cta: {
-      title: "¿Listo para el siguiente nivel?",
-      desc: "Haga clic en el botón de abajo para agendar una reunión de diagnóstico gratuita con nuestro equipo sénior.",
-      button: "Agendar Agora por WhatsApp",
-      disclaimer: "Al hacer clic, acepta el procesamiento de sus datos para fines de contacto comercial según nuestra política de privacidad.",
-      urgency: "Cupos limitados para nuevos socios este mes",
+      title: "Si la estructura ya existe, el siguiente paso es la adopción con método.",
+      desc: "Agenda una conversación para validar el prerequisito, entender tu momento operacional y confirmar si Process Activation es el encaje correcto para tu fase actual.",
+      button: "Agendar conversación",
+      disclaimer: "Al iniciar el contacto, autorizas a TAG08 a tratar tus datos para diagnóstico comercial según nuestra política de privacidad.",
+      urgency: "Sin compromiso. El objetivo es mapear el escenario y alinear expectativas con claridad."
     },
     cookie: {
       title: "Privacidad y Datos",
@@ -301,38 +322,48 @@ export const translations: Record<Language, TranslationSchema> = {
   },
   fr: {
     hero: {
-      badge: "Plan de Base Studio",
-      title: "Vendez plus.",
-      titleAccent: "Paraissez mieux.",
-      description: "Nous transformons les entreprises stagnantes en marques dominantes grâce à une gestion stratégique du marketing et un design d'élite.",
-      cta: "Prendre Rendez-vous",
-      limited: "Places Limitées",
+      badge: "Process Activation | TAG08",
+      title: "Activation, apprentissage appliqué",
+      titleAccent: "et gouvernance de l'exécution.",
+      description: "Le vrai gain arrive lorsque la structure est enseignée correctement, appliquée au quotidien, accompagnée de près et ajustée en continu à la réalité de l'opération.",
+      bullets: [
+        "Transformez des processus structurés en apprentissage appliqué.",
+        "Installez une méthode opérationnelle enseignable et durable.",
+        "Conduisez l'adoption avec formation, accompagnement et ajustements progressifs.",
+        "Réduisez les improvisations et consolidez un standard d'exécution cohérent."
+      ],
+      cta: "Planifier une conversation",
+      ctaMicrocopy: "Conversation de qualification pour comprendre votre contexte, confirmer le prérequis et indiquer la meilleure voie.",
+      ctaSecondary: "Comprendre le fonctionnement",
+      limited: "Pas d'improvisations. Juste la méthode."
     },
     navbar: {
-      diagnosis: "Diagnostic",
-      free: "Gratuit",
+      diagnosis: "Planifier une conversation",
+      free: "Sans engagement",
       menu: {
-        problem: "Problème",
-        solution: "Solution",
-        plan: "Le Plan",
-        cycle: "Cycle",
+        desafio: "Défi",
+        ativacao: "Activation",
+        pilares: "Piliers",
+        ciclo: "Cycle",
+        faq: "FAQ",
       }
     },
     problem: {
-      label: "Le Scénario Actuel",
-      title: "Votre entreprise est-elle bloquée au stade du \"presque\" ?",
-      description: "Le marketing amateur est la plus grande perte de liquidités pour votre entreprise. Sans gestion de studio, vous brûlez des ressources sans bâtir de patrimoine numérique.",
+      label: "Le défi post-structuration",
+      title: "Des processus bien définis ne garantissent pas l'exécution.",
+      description: "Après la phase de diagnostic et de modélisation, la structure existe mais ne tient pas dans la routine. Process Activation évite qu'elle ne devienne de la documentation.",
       items: [
-        "Manque de cohérence dans la communication",
-        "Publicité payante sans stratégie de conversion",
-        "Incertitude sur le retour sur investissement",
-        "Surcharge opérationnelle de l'associé"
+        "Des processus bien définis mais peu utilisés.",
+        "Des équipes en difficulté pour s'adapter.",
+        "Une direction surchargée pour assurer l'exécution.",
+        "Pas de méthode claire pour enseigner et soutenir le nouveau modèle.",
+        "Une perte progressive de discipline opérationnelle."
       ],
       cards: {
-        posts: "Publications Irrégulières",
-        leads: "Leads Non Qualifiés",
-        money: "Argent Gaspillé",
-        brand: "Marque Invisible",
+        posts: "Processus oubliés",
+        leads: "Équipes déconnectées",
+        money: "Direction surchargée",
+        brand: "Discipline en perdition",
       }
     },
     pillars: {
@@ -346,29 +377,26 @@ export const translations: Record<Language, TranslationSchema> = {
       }
     },
     faq: {
-      title: "Foire Aux Questions",
-      subtitle: "FAQ — Foire Aux Questions sur le Plan de Base TAG08",
+      title: "Foire aux questions",
+      subtitle: "FAQ — Faites le point sur Process Activation",
       items: [
-        { question: "Le Plan de Base convient-il à tout type d'entreprise ?", answer: "Le Plan de Base est destiné aux entreprises ayant déjà validé leur modèle d'affaires et étant en phase de consolidation numérique, mais n'ayant pas d'équipe interne. Pas pour les débutants." },
-        { question: "S'agit-il uniquement de gestion des réseaux sociaux ?", answer: "Non. Le Plan de Base va plus loin : diagnostic stratégique, planification, production, publication et analyse mensuelle pour une croissance numérique continue." },
-        { question: "Sur quels canaux les contenus sont-ils publiés ?", answer: "Le contenu est publié sur Instagram et Facebook, selon le planning mensuel. D'autres canaux peuvent être évalués dans des propositions spécifiques." },
-        { question: "Qui crée les thèmes et les idées de contenu ?", answer: "TAG08 propose les thèmes stratégiques et le client peut contribuer avec ses suggestions. Le planning final est toujours validé ensemble avant la production." },
-        { question: "Les vidéos doivent-elles être enregistrées par TAG08 ?", answer: "Pas nécessairement. Elles peuvent être enregistrées par TAG08 ou fournies par le client, à condition de respecter les directives pour assurer la cohérence." },
-        { question: "Comment fonctionne le suivi des résultats ?", answer: "Chaque mois, nous organisons une réunion de suivi et livrons un rapport d'engagement, permettant d'ajuster la direction stratégique si nécessaire." },
-        { question: "Existe-t-il un contrat d'engagement ?", answer: "Non. Le Plan de Base n'a pas d'engagement contractuel. En cas d'annulation, un simple préavis de 30 jours est requis." },
-        { question: "Puis-je commander du contenu ou des services supplémentaires ?", answer: "Oui. Si nécessaire, des services ou contenus extras peuvent être commandés à la carte, sans modifier le format du Plan de Base." },
-        { question: "Le Plan de Base garantit-il des résultats spécifiques ?", answer: "Nous ne faisons pas de promesses irréalistes. Nous offrons structure, méthode et constance. Les résultats dépendent du marché, du produit et du client." },
-        { question: "Qu'est-ce qui est attendu du client pendant le plan ?", answer: "Le client doit fournir les matériaux dans les délais, désigner un point focal pour les validations et participer aux réunions mensuelles pour garantir la qualité." },
-        { question: "Dans quel délai le contenu sera-t-il en ligne ?", answer: "Après validation du planning, nous lançons la production. Chaque mois, un nouveau cycle commence le 15, assurant prévisibilité et organisation." },
-        { question: "Ce plan peut-il évoluer avec la croissance de mon entreprise ?", answer: "Oui. Le Plan de Base est conçu comme une porte d'entrée évolutive. À mesure que l'entreprise grandit, de nouvelles stratégies peuvent être intégrées." }
+        { question: "Process Activation remplace-t-il Process Intelligence ?", answer: "Non. Process Activation dépend de la souscription préalable à Process Intelligence ; il sert à activer, enseigner et soutenir la structure déjà construite." },
+        { question: "Ce service redessine-t-il les processus ou effectue-t-il un nouveau diagnostic ?", answer: "Non. Le service ne redessine pas les processus, n'effectue pas de diagnostic supplémentaire et ne remplace pas la phase de structuration." },
+        { question: "TAG08 exécute-t-il l'opération à la place de l'équipe ?", answer: "Non. Process Activation ne comprend pas l'exécution directe des activités opérationnelles, et ne remplace pas les fonctions internes de gestion, coordination ou exploitation." },
+        { question: "Comment fonctionne le cycle mensuel dans la pratique ?", answer: "Chaque mois, un cycle construit/évolue le méthode, définit le parcours du mois, mène les formations spécialisées, accompagne les supports, suit l'exécution réelle et ajuste de manière incrémentale selon les apprentissages." },
+        { question: "Qu'est-ce que le FIM ?", answer: "C'est le Framework d'Implémentation de la Méthode : la structure mensuelle qui organise la construction/affinement de la méthode, le parcours d'application, le contenu programmatique et la priorisation stratégique selon la réalité de l'entreprise." },
+        { question: "Où se situe le SEBRAE dans ce service ?", answer: "Comme complément stratégique pour viabiliser les matériels éducatifs/méthodologiques et les actifs didactiques. Il ne couvre pas le suivi mensuel, la construction du méthode, les formations menées par TAG08 ni la gouvernance de l'exécution." },
+        { question: "L'investissement mensuel inclut-il les projets SEBRAE ?", answer: "Non. Les projets incitatifs ont des budgets, périmètres et délais propres et sont traités indépendamment de l'investissement mensuel." },
+        { question: "Qu'est-ce qui peut impacter le rythme des livraisons ?", answer: "L'absence ou le retard de participation de la direction, la disponibilité des équipes, l'application interne de la méthode et le partage des inputs peuvent affecter le rythme du plan de travail et des livraisons." },
+        { question: "Au bout de combien de temps l'équipe commence-t-elle à appliquer la méthode ?", answer: "Le service opère avec des phases de méthode enseignable (semaines 1–2) et d'activation pratique (semaines 3–6), mais le rythme réel dépend de la maturité de l'équipe, du moment du business et de l'engagement interne." }
       ]
     },
     cta: {
-      title: "Prêt pour le niveau suivant ?",
-      desc: "Cliquez sur le bouton ci-dessous pour planifier une réunion de diagnostic gratuite avec notre équipe senior.",
-      button: "Réserver via WhatsApp",
-      disclaimer: "En cliquant, vous acceptez le traitement de vos données à des fins de contact commercial conformément à notre politique de confidentialité.",
-      urgency: "Places limitées pour de nouveaux partenaires ce mois-ci",
+      title: "Si la structure existe déjà, la prochaine étape est l'adoption avec méthode.",
+      desc: "Planifiez une conversation pour valider le prérequis, comprendre votre moment opérationnel et confirmer si Process Activation est le bon alignement pour votre phase actuelle.",
+      button: "Planifier une conversation",
+      disclaimer: "En lançant le contact, vous autorisez TAG08 à traiter vos données pour un diagnostic commercial selon notre politique de confidentialité.",
+      urgency: "Sans engagement. L'objectif est de cartographier le contexte et d'aligner les attentes avec clarté."
     },
     cookie: {
       title: "Confidentialité & Données",

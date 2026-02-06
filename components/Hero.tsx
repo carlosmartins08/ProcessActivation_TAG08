@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import Image from 'next/image';
 import { useTranslation } from './LanguageContext';
 
 const Hero: React.FC = () => {
@@ -24,17 +25,36 @@ const Hero: React.FC = () => {
               {t.hero.title} <br />
               <span className="text-brand-lime">{t.hero.titleAccent}</span>
             </h1>
-            <p className="reveal stagger-3 text-xl text-slate-400 mb-12 leading-relaxed max-w-xl font-medium">
+            <p className="reveal stagger-3 text-xl text-slate-400 mb-8 leading-relaxed max-w-xl font-medium">
               {t.hero.description}
             </p>
-            <div className="reveal stagger-4 flex flex-col sm:flex-row gap-6 justify-center lg:justify-start">
-              <a 
-                href="#contato" 
-                className="btn-magnetic inline-flex items-center justify-center px-12 py-5 bg-brand-lime text-brand-black rounded-full font-black text-xl hover:shadow-[0_0_30px_rgba(212,255,0,0.5)] transition-all"
-              >
-                {t.hero.cta}
-              </a>
-              <div className="flex items-center gap-4 text-white/50 text-sm font-bold uppercase tracking-widest">
+            <div className="reveal stagger-3 grid gap-3 mb-10 max-w-xl text-left">
+              {t.hero.bullets.map((bullet, index) => (
+                <div key={index} className="flex items-start gap-3 text-slate-200 font-medium">
+                  <span className="flex items-center justify-center w-3 h-3 rounded-full bg-brand-lime mt-2"></span>
+                  <p className="text-base">{bullet}</p>
+                </div>
+              ))}
+            </div>
+            <div className="reveal stagger-4 flex flex-col gap-4 max-w-xl">
+              <div className="flex flex-col sm:flex-row sm:items-center gap-4">
+                <a 
+                  href="#contato" 
+                  className="btn-primary btn-magnetic hover:shadow-[0_0_30px_rgba(212,255,0,0.4)] hover:scale-105 active:scale-95"
+                >
+                  {t.hero.cta}
+                </a>
+                <a 
+                  href="#como-funciona" 
+                  className="text-sm font-black uppercase tracking-[0.4em] text-white/70 hover:text-white transition-colors"
+                >
+                  {t.hero.ctaSecondary}
+                </a>
+              </div>
+              <p className="text-xs text-slate-400 font-semibold uppercase tracking-[0.3em]">
+                {t.hero.ctaMicrocopy}
+              </p>
+              <div className="flex items-center gap-4 text-white/60 text-xs font-bold uppercase tracking-[0.4em]">
                 <span className="w-12 h-px bg-white/20"></span>
                 {t.hero.limited}
               </div>
@@ -42,12 +62,14 @@ const Hero: React.FC = () => {
           </div>
           <div className="flex-1 relative hidden lg:block reveal stagger-4">
             <div className="relative z-10 rounded-3xl overflow-hidden border border-white/10 shadow-2xl group">
-              <img 
-                src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=800&auto=format&fit=crop" 
-                alt="Equipe de consultoria estratégica da TAG08 planejando o crescimento de uma marca premium" 
-                width="800"
-                height="533"
-                className="w-full grayscale brightness-50 contrast-125 transition-transform duration-700 group-hover:scale-105"
+              <Image
+                src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=800&auto=format&fit=crop"
+                alt="Equipe de consultoria estratégica da TAG08 planejando o crescimento de uma marca premium"
+                width={800}
+                height={533}
+                priority
+                className="w-full h-auto grayscale brightness-50 contrast-125 transition-transform duration-700 group-hover:scale-105"
+                sizes="(max-width: 768px) 100vw, 50vw"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-brand-black via-transparent to-transparent"></div>
             </div>

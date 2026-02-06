@@ -2,10 +2,12 @@ import { Metadata } from 'next';
 import Navbar from '../components/Navbar';
 import Hero from '../components/Hero';
 import ProblemContext from '../components/ProblemContext';
-import ValueProposition from '../components/ValueProposition';
-import IncludedPillars from '../components/IncludedPillars';
+import ProcessDefinition from '../components/ProcessDefinition';
+import Prerequisite from '../components/Prerequisite';
+import ProcessPhases from '../components/ProcessPhases';
+import ServiceArchitecture from '../components/ServiceArchitecture';
 import MonthlyCycle from '../components/MonthlyCycle';
-import StrategicBenefits from '../components/StrategicBenefits';
+import SebraeRole from '../components/SebraeRole';
 import InvestmentAndSecurity from '../components/InvestmentAndSecurity';
 import ClientResponsibilities from '../components/ClientResponsibilities';
 import FAQ from '../components/FAQ';
@@ -15,23 +17,24 @@ import CookieBanner from '../components/CookieBanner';
 import PrivacyModal from '../components/PrivacyModal';
 import CookiePolicyModal from '../components/CookiePolicyModal';
 import LanguageSwitcher from '../components/LanguageSwitcher';
+import ScrollReveal from '../components/ScrollReveal';
 
 export const metadata: Metadata = {
-  title: 'Plano Base TAG08 | Marketing Estratégico & Design de Elite',
-  description: 'Acelere seu crescimento com o Plano Base TAG08. Consultoria estratégica mensal com conteúdo premium, tráfego pago e análise de dados para escala real de marcas que buscam o topo.',
+  title: 'Process Activation | TAG08 | Ativação com método',
+  description: 'Ativação, ensino aplicado e governança da execução para transformar processos estruturados em capacidade operacional sustentável.',
   alternates: {
-    canonical: 'https://tag08.com.br/plano-base',
+    canonical: 'https://tag08.com.br/process-activation',
     languages: {
-      'pt-BR': 'https://tag08.com.br/plano-base',
-      'en-US': 'https://tag08.com.br/en/plano-base',
-      'es-ES': 'https://tag08.com.br/es/plano-base',
-      'fr-FR': 'https://tag08.com.br/fr/plano-base',
+      'pt-BR': 'https://tag08.com.br/process-activation',
+      'en-US': 'https://tag08.com.br/en/process-activation',
+      'es-ES': 'https://tag08.com.br/es/process-activation',
+      'fr-FR': 'https://tag08.com.br/fr/process-activation',
     },
   },
   openGraph: {
-    title: 'Plano Base TAG08 | Marketing Estratégico & Design de Elite',
-    description: 'Marketing de elite para empresas em consolidação digital. Conteúdo premium, tráfego pago e estratégia de escala real.',
-    url: 'https://tag08.com.br/plano-base',
+    title: 'Process Activation | TAG08 | Ativação com método',
+    description: 'Process Activation | TAG08 ativa, ensina e governa a execução dos processos com ciclos mensais, treinamento aplicado e acompanhamento real.',
+    url: 'https://tag08.com.br/process-activation',
     siteName: 'TAG08 Studio',
     type: 'website',
     images: [
@@ -39,14 +42,14 @@ export const metadata: Metadata = {
         url: 'https://tag08.com.br/og-plano-base.png',
         width: 1200,
         height: 630,
-        alt: 'Plano Base TAG08 - Marketing Estratégico e Design de Elite',
+        alt: 'Process Activation | TAG08 - Ativação com método',
       }
     ]
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Plano Base TAG08 | Marketing Estratégico de Elite',
-    description: 'Consultoria estratégica mensal para escala real e posicionamento premium.',
+    title: 'Process Activation | TAG08',
+    description: 'Ativação, ensino aplicado e governança de execução para transformar processos estruturados.',
     images: ['https://tag08.com.br/og-plano-base.png'],
   }
 };
@@ -55,24 +58,24 @@ export default function Page() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",
-    "serviceType": "Marketing Digital Estratégico",
-    "name": "Plano Base TAG08",
+    "serviceType": "Process Activation | TAG08",
+    "name": "Process Activation | TAG08",
     "provider": {
       "@type": "Organization",
       "name": "TAG08",
       "url": "https://tag08.com.br"
     },
-    "description": "Marketing estratégico mensal para empresas em consolidação digital. Focado em conteúdo, tráfego pago e escala de marca.",
+    "description": "Ativação, ensino aplicado e governança da execução para transformar processos estruturados em capacidade operacional sustentável.",
     "areaServed": "Worldwide",
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
-      "name": "Catálogo de Serviços de Marketing",
+      "name": "Catálogo de Serviços Operacionais",
       "itemListElement": [
         {
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Gestão de Tráfego Pago e Produção de Conteúdo Premium"
+            "name": "Process Activation | TAG08"
           }
         }
       ]
@@ -86,17 +89,20 @@ export default function Page() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <Navbar />
+      <ScrollReveal />
       <main>
-        <Hero />
-        <ProblemContext />
-        <div className="reveal"><ValueProposition /></div>
-        <IncludedPillars />
+        <div className="reveal"><Hero /></div>
+        <div className="reveal"><ProblemContext /></div>
+        <div className="reveal"><ProcessDefinition /></div>
+        <div className="reveal"><Prerequisite /></div>
+        <div className="reveal"><ProcessPhases /></div>
+        <div className="reveal"><ServiceArchitecture /></div>
         <div className="reveal"><MonthlyCycle /></div>
-        <StrategicBenefits />
-        <div className="reveal"><InvestmentAndSecurity /></div>
+        <div className="reveal"><SebraeRole /></div>
         <div className="reveal"><ClientResponsibilities /></div>
+        <div className="reveal"><InvestmentAndSecurity /></div>
         <div className="reveal"><FAQ /></div>
-        <FinalCTA />
+        <div className="reveal"><FinalCTA /></div>
       </main>
       <Footer />
       <CookieBanner />

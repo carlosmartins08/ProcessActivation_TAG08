@@ -34,7 +34,10 @@ export interface TranslationSchema {
     badge: string;
     title: string;
     titleAccent: string;
+    bullets: string[];
     description: string;
+    ctaMicrocopy: string;
+    ctaSecondary: string;
     cta: string;
     limited: string;
   };
@@ -42,10 +45,11 @@ export interface TranslationSchema {
     diagnosis: string;
     free: string;
     menu: {
-      problem: string;
-      solution: string;
-      plan: string;
-      cycle: string;
+      desafio: string;
+      ativacao: string;
+      pilares: string;
+      ciclo: string;
+      faq: string;
     };
   };
   problem: {

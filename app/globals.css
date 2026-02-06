@@ -72,3 +72,64 @@ body {
   -ms-overflow-style: none;  /* IE and Edge */
   scrollbar-width: none;  /* Firefox */
 }
+
+@layer components {
+  .section-label {
+    @apply text-xs font-black uppercase;
+    letter-spacing: 0.35em;
+  }
+
+  .section-heading {
+    @apply font-black uppercase italic leading-tight;
+    letter-spacing: -0.03em;
+  }
+
+  .section-copy {
+    @apply text-base leading-relaxed font-medium tracking-tight;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-12 py-5 rounded-full font-black text-xl uppercase bg-brand-lime text-brand-black shadow-lg transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-lime focus-visible:ring-offset-2 focus-visible:ring-offset-brand-black;
+    letter-spacing: 0.35em;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-12 py-5 rounded-2xl font-black text-xl uppercase bg-brand-black text-brand-lime border border-white/10 shadow-lg transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-lime focus-visible:ring-offset-2 focus-visible:ring-offset-brand-black;
+    letter-spacing: 0.3em;
+  }
+
+  .btn-sm {
+    @apply uppercase font-black;
+    padding: 0.5rem 1rem;
+    font-size: 0.625rem;
+    letter-spacing: 0.35em;
+    border-radius: 1.1rem;
+  }
+
+  .btn-lg {
+    @apply text-2xl px-16 py-6;
+    border-radius: 2.25rem;
+  }
+}
+
+@layer utilities {
+  .interactive-icon {
+    transition: transform 280ms ease, box-shadow 280ms ease, background 280ms ease;
+    will-change: transform;
+  }
+
+  .interactive-icon:hover,
+  .interactive-icon:focus-visible {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.35);
+  }
+
+  .hover-elevate {
+    transition: transform 240ms ease, box-shadow 240ms ease;
+  }
+
+  .hover-elevate:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.25);
+  }
+}
